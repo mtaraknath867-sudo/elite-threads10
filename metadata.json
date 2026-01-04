@@ -1,0 +1,7 @@
+{
+  "name": "EliteThreads - Premium Fashion Store",
+  "description": "A professional e-commerce platform for selling clothes with a Flipkart-inspired UI, featuring an admin panel, cart management, and checkout system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
